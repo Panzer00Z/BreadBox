@@ -188,7 +188,6 @@ The build went from printing the enclosure, through fitting the instruments and 
 <td width="33%" align="center"><img src="photos/22-rear-of-the-enclosure.jpg" width="280" alt="Closed rear of the enclosure showing the power switch and the incoming cable"><br><sub>Rear of the enclosure</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center"><img src="photos/23-station-fully-assembled.jpg" width="280" alt="The fully assembled station on the bench"><br><sub>Fully assembled</sub></td>
 <td width="33%" align="center"><img src="photos/24-front-panel-reinforcement.jpg" width="280" alt="Interior of the upper module showing the reinforcing strips around the front panel perimeter"><br><sub>Front panel perimeter reinforcement</sub></td>
 <td width="33%" align="center"><img src="photos/25-station-on-the-desk.jpg" width="280" alt="The station on the desk in front of a monitor, next to a keyboard"><br><sub>Station at the desk</sub></td>
 </tr>
